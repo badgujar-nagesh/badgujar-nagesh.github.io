@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nagesh Badgujar — Senior Software Engineer &amp; Systems Architect</title>
+<meta name="description" content="Nagesh Badgujar — Senior Software Engineer & Engineering Lead. 11+ years building Node.js, NestJS, Laravel & AI/RAG systems for fintech, healthcare, logistics and e-commerce. Available for freelance engagements.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230B1420%22/><circle cx=%2250%22 cy=%2250%22 r=%2214%22 fill=%22none%22 stroke=%22%23F2A93B%22 stroke-width=%228%22/><circle cx=%2250%22 cy=%2216%22 r=%227%22 fill=%22%2349D9C0%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="grid-backdrop" aria-hidden="true"></div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="Nagesh Badgujar, home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28">
+          <circle cx="16" cy="16" r="9" fill="none" stroke="var(--amber)" stroke-width="3"/>
+          <circle cx="16" cy="4" r="3.4" fill="var(--teal)"/>
+        </svg>
+      </span>
+      <span class="logo-text">NB<span class="logo-dot">.</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#stack">Stack</a>
+      <a href="#work">Work</a>
+      <a href="#log">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <span class="status-chip" title="Currently open to new freelance engagements">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Available for work
+      </span>
+      <a class="btn btn-ghost header-resume" href="assets/Nagesh_Badgujar_Resume.pdf" download>Resume</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#stack">Stack</a>
+    <a href="#work">Work</a>
+    <a href="#log">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="assets/Nagesh_Badgujar_Resume.pdf" download>Download résumé</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap" id="overview">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Nashik, Maharashtra, India — IST (UTC+5:30)</p>
+      <h1>Nagesh Badgujar</h1>
+      <p class="hero-role">Senior Software Engineer &amp; Engineering Lead</p>
+      <p class="hero-desc">I design and ship the backend systems that other products quietly depend on — microservice
+        architectures, RBAC frameworks, payment and carrier integrations, and increasingly, AI &amp; RAG pipelines
+        that hold up under real production load. 11+ years across fintech, healthcare, logistics and e-commerce.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#work">View case studies</a>
+        <a class="btn btn-outline" href="#contact">Start a project</a>
+      </div>
+      <ul class="hero-meta">
+        <li><strong>11+</strong> years shipping production systems</li>
+        <li><strong>8+</strong> enterprise apps architected end-to-end</li>
+        <li><strong>30+</strong> third-party integrations delivered</li>
+      </ul>
+    </div>
+
+    <div class="hero-diagram reveal" aria-hidden="true">
+      <div class="diagram-frame">
+        <p class="diagram-label">// request path — typical service architecture</p>
+        <svg viewBox="0 0 460 360" class="sysmap" role="img" aria-label="Diagram of a typical system Nagesh builds: client to API gateway, to service layer, to database and AI layer">
+          <g class="sysmap-lines" fill="none" stroke="var(--line-bright)" stroke-width="1.6">
+            <path id="p1" d="M70,40 L70,95" />
+            <path id="p2" d="M70,150 L70,175 Q70,190 85,190 L150,190" />
+            <path id="p3" d="M70,150 L70,175 Q70,190 55,190 L20,190 Q5,190 5,205 L5,230" stroke-dasharray="4 5" opacity="0"/>
+            <path id="p4" d="M230,190 L300,190 Q315,190 315,205 L315,235" />
+            <path id="p5" d="M230,190 L230,235" />
+            <path id="p6" d="M230,290 L230,310" />
+            <path id="p7" d="M315,290 L315,310" />
+          </g>
+
+          <!-- Client -->
+          <g class="node" transform="translate(30,10)">
+            <rect width="80" height="30" rx="6"/>
+            <text x="40" y="20">Client</text>
+          </g>
+
+          <!-- Gateway -->
+          <g class="node node-accent" transform="translate(15,95)">
+            <rect width="110" height="55" rx="8"/>
+            <text x="55" y="24">API</text>
+            <text x="55" y="40">Gateway</text>
+          </g>
+
+          <!-- Services -->
+          <g class="node" transform="translate(150,163)">
+            <rect width="80" height="52" rx="7"/>
+            <text x="40" y="22">NestJS</text>
+            <text x="40" y="37">service</text>
+          </g>
+
+          <!-- AI layer -->
+          <g class="node node-teal" transform="translate(270,163)">
+            <rect width="90" height="52" rx="7"/>
+            <text x="45" y="22">RAG /</text>
+            <text x="45" y="37">LLM layer</text>
+          </g>
+
+          <!-- Datastores -->
+          <g class="node node-dim" transform="translate(190,235)">
+            <rect width="80" height="55" rx="26"/>
+            <text x="40" y="24">Postgres</text>
+            <text x="40" y="39">/ Redis</text>
+          </g>
+          <g class="node node-dim" transform="translate(275,235)">
+            <rect width="80" height="55" rx="26"/>
+            <text x="40" y="24">Qdrant</text>
+            <text x="40" y="39">vectors</text>
+          </g>
+
+          <!-- flowing packet -->
+          <circle class="packet" r="4" fill="var(--amber)">
+            <animateMotion dur="4.2s" repeatCount="indefinite"
+              path="M70,40 L70,95 L70,150 Q70,190 85,190 L230,190 L300,190 Q315,190 315,205 L315,235" />
+          </circle>
+          <circle class="packet packet-2" r="4" fill="var(--teal)">
+            <animateMotion dur="4.2s" begin="1.4s" repeatCount="indefinite"
+              path="M70,40 L70,95 L70,150 Q70,190 85,190 L230,190 L230,235" />
+          </circle>
+        </svg>
+        <p class="diagram-caption">Simplified — actual shape varies by client, load and compliance needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ METRICS ============ -->
+  <section class="metrics wrap" aria-label="Track record">
+    <div class="metrics-head reveal">
+      <p class="eyebrow">// track record</p>
+      <h2>Numbers from real production systems</h2>
+    </div>
+    <div class="metrics-grid">
+      <div class="metric-card reveal">
+        <p class="metric-label">EXPERIENCE</p>
+        <p class="metric-value">11<span>+</span></p>
+        <p class="metric-desc">years architecting &amp; shipping full-stack systems</p>
+      </div>
+      <div class="metric-card reveal">
+        <p class="metric-label">DELIVERY</p>
+        <p class="metric-value">8<span>+</span></p>
+        <p class="metric-desc">enterprise apps led end-to-end across 4 industries</p>
+      </div>
+      <div class="metric-card reveal">
+        <p class="metric-label">THROUGHPUT</p>
+        <p class="metric-value">500K<span>+</span></p>
+        <p class="metric-desc">transactions &amp; webhook events processed monthly</p>
+      </div>
+      <div class="metric-card reveal">
+        <p class="metric-label">RELIABILITY</p>
+        <p class="metric-value">99.95<span>%</span></p>
+        <p class="metric-desc">uptime SLA on a real-time multi-tenant platform</p>
+      </div>
+      <div class="metric-card reveal">
+        <p class="metric-label">INTEGRATIONS</p>
+        <p class="metric-value">30<span>+</span></p>
+        <p class="metric-desc">payment, carrier, CRM &amp; comms APIs shipped</p>
+      </div>
+      <div class="metric-card reveal">
+        <p class="metric-label">LEADERSHIP</p>
+        <p class="metric-value">25<span>%</span></p>
+        <p class="metric-desc">sprint velocity gain mentoring a 6-engineer team</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STACK / ARCHITECTURE LAYERS ============ -->
+  <section class="stack-section wrap" id="stack">
+    <div class="section-head reveal">
+      <p class="eyebrow">// stack</p>
+      <h2>The way I actually layer a system</h2>
+      <p class="section-sub">Not a skills cloud — this is roughly how a project comes together, top to bottom.</p>
+    </div>
+
+    <div class="layers reveal">
+      <div class="layer">
+        <div class="layer-label">
+          <span class="layer-tag">INTERFACE</span>
+          <span class="layer-name">What the user touches</span>
+        </div>
+        <div class="layer-pills">
+          <span>React.js</span><span>Vue.js</span><span>Tailwind CSS</span><span>Shopify Hydrogen</span><span>HTML5 / CSS3</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="layer-label">
+          <span class="layer-tag">SERVICE</span>
+          <span class="layer-name">Business logic &amp; APIs</span>
+        </div>
+        <div class="layer-pills">
+          <span>Node.js</span><span>NestJS</span><span>Express.js</span><span>Laravel</span><span>Symfony</span><span>GraphQL</span><span>REST</span><span>WebSockets</span>
+        </div>
+      </div>
+      <div class="layer layer-teal">
+        <div class="layer-label">
+          <span class="layer-tag">INTELLIGENCE</span>
+          <span class="layer-name">AI &amp; RAG</span>
+        </div>
+        <div class="layer-pills">
+          <span>OpenAI GPT-4 / 3.5</span><span>Claude API</span><span>LangChain</span><span>Qdrant</span><span>Embeddings</span><span>Agentic AI</span><span>Prompt Engineering</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="layer-label">
+          <span class="layer-tag">DATA</span>
+          <span class="layer-name">State &amp; persistence</span>
+        </div>
+        <div class="layer-pills">
+          <span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span>
+        </div>
+      </div>
+      <div class="layer">
+        <div class="layer-label">
+          <span class="layer-tag">PLATFORM</span>
+          <span class="layer-name">Infra &amp; delivery</span>
+        </div>
+        <div class="layer-pills">
+          <span>AWS Lambda / EC2 / S3 / RDS</span><span>Docker</span><span>GitHub Actions</span><span>RabbitMQ</span><span>Linux</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="integrations reveal">
+      <p class="eyebrow small">// frequently wired in</p>
+      <div class="integrations-row">
+        <span>Stripe</span><span>Razorpay</span><span>Shopify Storefront API</span><span>FedEx / UPS / DHL / USPS</span><span>Twilio</span><span>SendGrid</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK / PROJECTS ============ -->
+  <section class="work-section wrap" id="work">
+    <div class="section-head reveal">
+      <p class="eyebrow">// selected work</p>
+      <h2>Case studies</h2>
+      <p class="section-sub">Five projects that show the range — AI agents, headless commerce, logistics, serverless and healthtech.</p>
+    </div>
+
+    <div class="case-list">
+
+      <article class="case-card reveal">
+        <div class="case-top">
+          <h3>AI-Powered Multi-Tenant Support Agents Platform</h3>
+          <span class="case-tag">RAG · AGENTIC AI</span>
+        </div>
+        <p class="case-summary">A production SaaS hosting 10+ specialised AI agents — Scrum Master, Knowledge Base,
+          Requirement Engineer — cutting manual support workload by 60% for early adopters.</p>
+        <ul class="case-points">
+          <li>GPT-4 + a Qdrant-backed RAG pipeline searching 100,000+ document embeddings with sub-200ms responses.</li>
+          <li>Real-time WebSocket sessions for 500+ concurrent users, queued through RabbitMQ, at 99.95% uptime.</li>
+          <li>Tenant-level RBAC with 50+ configurable roles — no code changes needed per client.</li>
+        </ul>
+        <div class="case-stack">
+          <span>NestJS</span><span>React.js</span><span>MongoDB</span><span>Qdrant</span><span>RabbitMQ</span><span>OpenAI API</span><span>WebSockets</span>
+        </div>
+      </article>
+
+      <article class="case-card reveal">
+        <div class="case-top">
+          <h3>Lawn Care Subscription E-Commerce Platform</h3>
+          <span class="case-tag">HEADLESS COMMERCE</span>
+        </div>
+        <p class="case-summary">A headless Shopify storefront rebuilt on React/Hydrogen, replacing a legacy Liquid
+          theme and adding tiered subscription billing.</p>
+        <ul class="case-points">
+          <li>45% faster page loads over the legacy theme.</li>
+          <li>Subscription engine with 5 tiered plans and automated billing lifted customer lifetime value by 30%.</li>
+          <li>Real-time inventory sync across 1,000+ SKUs via the Shopify Storefront API — zero oversell incidents.</li>
+        </ul>
+        <div class="case-stack">
+          <span>Laravel</span><span>React.js</span><span>Shopify Storefront API</span><span>Hydrogen</span>
+        </div>
+      </article>
+
+      <article class="case-card reveal">
+        <div class="case-top">
+          <h3>Enterprise Logistics &amp; Order Tracking System</h3>
+          <span class="case-tag">LOGISTICS</span>
+        </div>
+        <p class="case-summary">End-to-end platform covering warehouse intake, carrier dispatch, live tracking and
+          returns for 20,000+ orders a month.</p>
+        <ul class="case-points">
+          <li>Live tracking across 4 major carriers cut WISMO tickets by 50% and lifted NPS by 18 points.</li>
+          <li>Sync pipelines to Shopify, WooCommerce and Magento processed 500K+ webhook events monthly with zero data loss.</li>
+        </ul>
+        <div class="case-stack">
+          <span>NestJS</span><span>React.js</span><span>MySQL</span><span>MongoDB</span>
+        </div>
+      </article>
+
+      <article class="case-card reveal">
+        <div class="case-top">
+          <h3>Property Search &amp; Comparison Platform</h3>
+          <span class="case-tag">SERVERLESS</span>
+        </div>
+        <p class="case-summary">A serverless listings aggregator on AWS Lambda, unifying 50,000+ properties from 6
+          data sources into one normalized search.</p>
+        <ul class="case-points">
+          <li>Stripe-powered escrow-style bookings processed $2M+ in year one.</li>
+          <li>Serverless design cut infra overhead 40% vs. equivalent EC2, auto-scaling 10x during launches.</li>
+        </ul>
+        <div class="case-stack">
+          <span>Node.js</span><span>React.js</span><span>AWS Lambda</span><span>MySQL</span><span>Stripe</span>
+        </div>
+      </article>
+
+      <article class="case-card reveal">
+        <div class="case-top">
+          <h3>Smart Telemedicine &amp; Wellness Platform</h3>
+          <span class="case-tag">HEALTHTECH</span>
+        </div>
+        <p class="case-summary">Cross-platform telemedicine app for 5,000+ active patients — video consults, diet
+          plans and wellness dashboards kept in sync in real time.</p>
+        <ul class="case-points">
+          <li>Unified health-metric sync across web and mobile with sub-1-second data freshness.</li>
+          <li>4.6 / 5 average patient satisfaction score.</li>
+        </ul>
+        <div class="case-stack">
+          <span>React.js</span><span>Node.js</span><span>REST APIs</span>
+        </div>
+      </article>
+
+    </div>
+
+    <details class="earlier-work reveal">
+      <summary>Earlier project work — clinical, SEO ops, hospitality &amp; education platforms</summary>
+      <div class="earlier-grid">
+        <div>
+          <h4>Clinical Trial Transparency &amp; Data Sharing Platform</h4>
+          <p>Compliance-ready trial-data and CMS platform for 3+ research agencies, with encrypted storage and audit-trail logging — cut manual data handling by 50%.</p>
+        </div>
+        <div>
+          <h4>Seeders SEO Automation Tool</h4>
+          <p>URL discovery and assignment engine processing 10,000+ URLs/day for 100+ client accounts, improving campaign ROI by 35%.</p>
+        </div>
+        <div>
+          <h4>Hotel Management System</h4>
+          <p>Booking, inventory and guest-lifecycle platform for 5+ hotels with role-based operations — eliminated double-booking entirely.</p>
+        </div>
+        <div>
+          <h4>Educational Management System</h4>
+          <p>Multi-role academic platform for 2,000+ users automating exams, results and fee payments.</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- ============ EXPERIENCE LOG ============ -->
+  <section class="log-section wrap" id="log">
+    <div class="section-head reveal">
+      <p class="eyebrow">// experience log</p>
+      <h2>Where this was built</h2>
+    </div>
+
+    <div class="changelog">
+      <article class="log-entry reveal">
+        <div class="log-marker">
+          <span class="log-version">v2</span>
+          <span class="log-status log-status-active">ACTIVE</span>
+        </div>
+        <div class="log-body">
+          <h3>Engineering Lead &amp; Senior Full Stack Developer</h3>
+          <p class="log-org">Netwin Info Solutions Pvt. Ltd., Nashik — Apr 2017 – Present</p>
+          <ul>
+            <li>Architected 8+ enterprise apps across logistics, e-commerce, healthcare and real estate — 30% faster time-to-market via reusable microservice modules.</li>
+            <li>Led migration of monolithic PHP systems to NestJS microservices: 3x throughput, 25% lower infra cost via Dockerized AWS deployments.</li>
+            <li>Designed RBAC frameworks adopted across 5+ client platforms, cutting new-module onboarding time by 40%.</li>
+            <li>Grew and mentored a 6-engineer team through code review and knowledge-sharing rhythms — 25% sprint velocity gain in 12 months.</li>
+            <li>Shipped 30+ third-party integrations powering 500K+ monthly transactions.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="log-entry reveal">
+        <div class="log-marker">
+          <span class="log-version">v1</span>
+          <span class="log-status log-status-archived">ARCHIVED</span>
+        </div>
+        <div class="log-body">
+          <h3>Full Stack Developer — PHP / Laravel</h3>
+          <p class="log-org">Moderni InfoTech, Nashik — Mar 2015 – Apr 2017</p>
+          <ul>
+            <li>Built and maintained 5+ multi-tenant Laravel/MySQL apps serving 50,000+ registered users.</li>
+            <li>Engineered a Stripe + Razorpay payment layer handling 10,000+ monthly transactions at a 99.9% success rate.</li>
+            <li>Delivered 3 domain-specific platforms — education, hospitality, clinical — on schedule.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="credentials reveal">
+      <div>
+        <p class="eyebrow small">// education</p>
+        <p><strong>MCA</strong> — JSPM's Eniac Institute of Computer Applications, SPPU (2014)</p>
+        <p><strong>B.Sc. Computer Science</strong> — ASC College Chopda, NMU (2011)</p>
+      </div>
+      <div>
+        <p class="eyebrow small">// languages</p>
+        <p>English (professional) · Hindi (native) · Marathi (native)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact-section wrap" id="contact">
+    <div class="contact-grid">
+      <div class="contact-intro reveal">
+        <p class="eyebrow">// contact</p>
+        <h2>Let's build something that has to hold up.</h2>
+        <p class="section-sub">Open to freelance and contract engagements — backend architecture, API integrations,
+          or AI/RAG features bolted onto an existing product. Based in IST, comfortable overlapping with US/EU hours.</p>
+        <a class="btn btn-primary" href="mailto:nageshbadgujar@gmail.com?subject=Project%20inquiry">Email me directly</a>
+      </div>
+
+      <div class="terminal reveal" role="group" aria-label="Contact details">
+        <div class="terminal-bar">
+          <span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span>
+          <span class="terminal-title">contact.sh</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="term-out">Nagesh B. Badgujar — Senior Software Engineer</p>
+          <p><span class="prompt">$</span> contact --email</p>
+          <p class="term-out">
+            <a href="mailto:nageshbadgujar@gmail.com">nageshbadgujar@gmail.com</a>
+            <button class="copy-btn" data-copy="nageshbadgujar@gmail.com" aria-label="Copy email address">copy</button>
+          </p>
+          <p><span class="prompt">$</span> contact --phone</p>
+          <p class="term-out"><a href="tel:+919970646923">+91 99706 46923</a></p>
+          <p><span class="prompt">$</span> contact --linkedin</p>
+          <p class="term-out"><a href="https://linkedin.com/in/nagesh-badgujar" target="_blank" rel="noopener">linkedin.com/in/nagesh-badgujar</a></p>
+          <p><span class="prompt">$</span> contact --location</p>
+          <p class="term-out">Nashik, Maharashtra, India</p>
+          <p class="term-cursor"><span class="prompt">$</span> <span class="blink">_</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>&copy; <span id="year"></span> Nagesh Badgujar. Built by hand, not from a template.</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
